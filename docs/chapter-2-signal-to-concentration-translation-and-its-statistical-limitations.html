@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Chapter 2: Signal-to-Concentration Translation and Its Statistical Limitations | LPC Setting Strategy for ~1% Failure Rate</title>
+  <meta name="description" content="<p>This book introduces statistical methods for determination of LPC concentration for ADA assay.
+Topics include statistical analysis for determination of LPC concentration.</p>" />
+  <meta name="generator" content="bookdown 0.42 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Chapter 2: Signal-to-Concentration Translation and Its Statistical Limitations | LPC Setting Strategy for ~1% Failure Rate" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="<p>This book introduces statistical methods for determination of LPC concentration for ADA assay.
+Topics include statistical analysis for determination of LPC concentration.</p>" />
+  <meta name="github-repo" content="rstudio/bookdown-demo" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Chapter 2: Signal-to-Concentration Translation and Its Statistical Limitations | LPC Setting Strategy for ~1% Failure Rate" />
+  
+  <meta name="twitter:description" content="<p>This book introduces statistical methods for determination of LPC concentration for ADA assay.
+Topics include statistical analysis for determination of LPC concentration.</p>" />
+  
+
+<meta name="author" content="Kyungmin In, GCCL" />
+
+
+<meta name="date" content="2025-10-01" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"/>
+<link rel="next" href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">LPC Setting Strategy for ~1% Failure Rate</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Introduction</a></li>
+<li class="chapter" data-level="" data-path="author.html"><a href="author.html"><i class="fa fa-check"></i>Author</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><i class="fa fa-check"></i>Chapter 1: Statistical Interpretation of the 1% Failure Rule</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#probabilistic-definition"><i class="fa fa-check"></i>1. Probabilistic Definition</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#standardized-representation"><i class="fa fa-check"></i>2. Standardized Representation</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#variance-combination-principle"><i class="fa fa-check"></i>3. Variance Combination Principle</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#combined-expression-for-lpc-mean"><i class="fa fa-check"></i>4. Combined Expression for LPC Mean</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#simplified-practical-form"><i class="fa fa-check"></i>5. Simplified Practical Form</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#interpretation-and-limitations"><i class="fa fa-check"></i>6. Interpretation and Limitations</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#bridge-to-practical-evaluation"><i class="fa fa-check"></i>7. Bridge to Practical Evaluation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><i class="fa fa-check"></i>Chapter 2: Signal-to-Concentration Translation and Its Statistical Limitations</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#proof-two-point-regression-linear-interpolation"><i class="fa fa-check"></i>Proof: Two-Point Regression ≡ Linear Interpolation</a></li>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#inverse-mapping"><i class="fa fa-check"></i>Inverse Mapping</a></li>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#practical-implication"><i class="fa fa-check"></i>Practical Implication</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#note-on-directionality-and-inhibition-scale"><i class="fa fa-check"></i>Note on Directionality and % Inhibition Scale</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#summary"><i class="fa fa-check"></i>Summary</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><i class="fa fa-check"></i>Chapter 3: Impact of Ignoring LPC Variance on the True Failure Rate</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#concept-and-setup"><i class="fa fa-check"></i>1. Concept and Setup</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#interpretation"><i class="fa fa-check"></i>2. Interpretation</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#theoretical-proof"><i class="fa fa-check"></i>3. Theoretical Proof</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#practical-implication-1"><i class="fa fa-check"></i>4. Practical Implication</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#optional-visualization-of-triangle-lpc--cp-distribution"><i class="fa fa-check"></i>5. Optional Visualization of <span class="math inline">\(\triangle\)</span> = LPC- CP Distribution</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#summary-points"><i class="fa fa-check"></i>Summary Points</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><i class="fa fa-check"></i>Chapter 4: Statistical Stability and Ethical Adjustment of LPC Design</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#the-meaning-of-1-in-practice"><i class="fa fa-check"></i>1. The Meaning of 1 % in Practice</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#why-arbitrary-lpc-adjustment-is-misleading"><i class="fa fa-check"></i>2. Why Arbitrary LPC Adjustment Is Misleading</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#the-correct-statistical-view"><i class="fa fa-check"></i>3. The Correct Statistical View</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#probabilistic-convergence"><i class="fa fa-check"></i>4. Probabilistic Convergence</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#gccls-principle"><i class="fa fa-check"></i>5. GCCL’s Principle</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#summary-1"><i class="fa fa-check"></i>6. Summary</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="final-summary.html"><a href="final-summary.html"><i class="fa fa-check"></i>Final Summary</a></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">LPC Setting Strategy for ~1% Failure Rate</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations" class="section level1 unnumbered hasAnchor">
+<h1>Chapter 2: Signal-to-Concentration Translation and Its Statistical Limitations<a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#chapter-2-signal-to-concentration-translation-and-its-statistical-limitations" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>In common ADA assay practice, the <strong>Screening Cut Point (SCP)</strong>—originally determined on the <em>signal scale</em>—is later expressed as a <em>concentration value</em> using the dilution curve from the positive control (PC). </p>
+<blockquote>
+<p><em>“…During development, sensitivity may be assessed by testing serial dilutions of a positive control antibody of known concentration, using individual or pooled matrix from treatment-naïve subjects. The dilution series should be no greater than two- or threefold, and a minimum of five dilutions should be tested. The sensitivity can be calculated by interpolating the linear portion of the dilution curve to the assay cut-point…”</em></p>
+<p>— <strong>U.S. FDA, Immunogenicity Testing of Therapeutic Protein Products (2019)</strong></p>
+</blockquote>
+<p>In most cases, the SCP lies between two adjacent PC dilutions. Connecting those two points yields a straight line that defines the local signal–concentration mapping:</p>
+<p><span class="math display">\[
+S = \beta_0 + \beta_1 C
+\]</span></p>
+<p>where</p>
+<p><span class="math display">\[
+\beta_1 = \frac{S_2 - S_1}{C_2 - C_1}, \qquad
+\beta_0 = S_1 - \beta_1 C_1.
+\]</span></p>
+<p>This is not a statistical regression in the conventional sense—it is <strong>linear interpolation</strong> between two points. Mathematically, however, it is identical to the ordinary least-squares (OLS) regression fitted to exactly two observations.</p>
+<hr />
+<div id="proof-two-point-regression-linear-interpolation" class="section level2 unnumbered hasAnchor">
+<h2>Proof: Two-Point Regression ≡ Linear Interpolation<a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#proof-two-point-regression-linear-interpolation" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Let the data be <span class="math inline">\((C_1,S_1)\)</span> and <span class="math inline">\((C_2,S_2)\)</span> with <span class="math inline">\(C_1 \ne C_2\)</span>.</p>
+<p>OLS coefficients are</p>
+<p><span class="math display">\[
+\hat\beta_1 =
+\frac{\sum (C_i-\bar C)(S_i-\bar S)}{\sum (C_i-\bar C)^2}
+= \frac{S_2 - S_1}{C_2 - C_1},
+\quad
+\hat\beta_0 = \bar S - \hat\beta_1 \bar C
+= S_1 - \hat\beta_1 C_1.
+\]</span></p>
+<p>Substituting back gives</p>
+<p><span class="math display">\[
+S(C) = S_1 + \frac{S_2 - S_1}{C_2 - C_1}\,(C - C_1),
+\]</span></p>
+<p>which is exactly the <strong>interpolation formula</strong>.<br />
+Because both points lie on this line, residuals are zero and no separate linearity test can be defined.</p>
+<hr />
+</div>
+<div id="inverse-mapping" class="section level2 unnumbered hasAnchor">
+<h2>Inverse Mapping<a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#inverse-mapping" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The corresponding concentration for any target signal <span class="math inline">\(S_\ast\)</span> is obtained by inversion:</p>
+<p><span class="math display">\[
+C_\ast = C_1 + \frac{S_\ast - S_1}{S_2 - S_1}\,(C_2 - C_1)
+       = \frac{S_\ast - \beta_0}{\beta_1}.
+\]</span></p>
+<p>Thus, the apparent “conversion of SCP signal to concentration” is a <strong>deterministic geometric operation</strong>, not a statistical estimation.</p>
+<hr />
+</div>
+<div id="practical-implication" class="section level2 unnumbered hasAnchor">
+<h2>Practical Implication<a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#practical-implication" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li>The slope (β₁) and intercept (β₀) are <strong>geometric parameters</strong> connecting two known dilution points.<br />
+</li>
+<li>No independent <em>linearity assessment</em> is applicable, since two points always define a unique line.<br />
+</li>
+<li>Reported concentration values derived this way should therefore be understood as <em>interpolated representations</em> of the original signal domain.<br />
+</li>
+<li>The true 1 % LPC-failure probability remains defined in the <em>signal scale</em>, consistent with the FDA principle:</li>
+</ul>
+<blockquote>
+<p>“…lead to the rejection of an assay run 1 % of the time.”</p>
+</blockquote>
+<hr />
+<div id="note-on-directionality-and-inhibition-scale" class="section level3 unnumbered hasAnchor">
+<h3>Note on Directionality and % Inhibition Scale<a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#note-on-directionality-and-inhibition-scale" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The interpolation assumes a <strong>monotonic</strong> relationship between signal and concentration within the local range surrounding the SCP.</p>
+<ul>
+<li>In <strong>bridging ADA assays</strong>, the signal increases with analyte concentration (<span class="math inline">\(S_2 &gt; S_1, C_2 &gt; C_1\)</span>), producing a <strong>positive slope</strong>.</li>
+<li>In <strong>competitive or inhibition-type assays</strong>, the signal decreases with increasing analyte concentration (<span class="math inline">\(S_2 &lt; S_1, C_2 &gt; C_1\)</span>), leading to a <strong>negative slope</strong>.</li>
+</ul>
+<p>Despite this change in direction, the same <strong>linear interpolation principle</strong> applies because the function remains monotonic.</p>
+<p>In <strong>confirmation assays</strong>, responses are typically expressed as <strong>percent inhibition (%Inhibition)</strong> instead of raw signal, defined as:</p>
+<p><span class="math display">\[
+\%Inhibition = 100 \times \left(1 - \frac{S_{\text{drug-spiked}}}{S_{\text{drug-unspiked}}}\right).
+\]</span></p>
+<p>Here, <span class="math inline">\(S_{\text{drug-spiked}}\)</span> is the mean signal measured in wells containing excess drug,<br />
+and <span class="math inline">\(S_{\text{drug-unspiked}}\)</span> is the mean signal from unspiked (screening) wells.<br />
+This transformation simply reverses the signal axis while preserving a linear and monotonic mapping.<br />
+Therefore, the same <strong>local linear interpolation</strong> principle applies to concentration translation in both screening and confirmation formats.</p>
+<hr />
+</div>
+</div>
+<div id="summary" class="section level2 unnumbered hasAnchor">
+<h2>Summary<a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#summary" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li>The common practice of expressing SCP and LPC in concentration units is based on <strong>two-point linear interpolation</strong>, mathematically identical to a 2-point OLS regression.<br />
+</li>
+<li>Because the interpolation passes exactly through both dilution points, <strong>linearity testing is unnecessary</strong> in this local range.<br />
+</li>
+<li>The statistical design (1 % failure probability) must always be referenced to the signal domain; concentration values merely provide a convenient reporting scale.</li>
+</ul>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/USERNAME/REPO/edit/BRANCH/02-signal_to_concentration.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["_main.HTML"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>

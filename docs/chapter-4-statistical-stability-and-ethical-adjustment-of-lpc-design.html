@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Chapter 4: Statistical Stability and Ethical Adjustment of LPC Design | LPC Setting Strategy for ~1% Failure Rate</title>
+  <meta name="description" content="<p>This book introduces statistical methods for determination of LPC concentration for ADA assay.
+Topics include statistical analysis for determination of LPC concentration.</p>" />
+  <meta name="generator" content="bookdown 0.42 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Chapter 4: Statistical Stability and Ethical Adjustment of LPC Design | LPC Setting Strategy for ~1% Failure Rate" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="<p>This book introduces statistical methods for determination of LPC concentration for ADA assay.
+Topics include statistical analysis for determination of LPC concentration.</p>" />
+  <meta name="github-repo" content="rstudio/bookdown-demo" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Chapter 4: Statistical Stability and Ethical Adjustment of LPC Design | LPC Setting Strategy for ~1% Failure Rate" />
+  
+  <meta name="twitter:description" content="<p>This book introduces statistical methods for determination of LPC concentration for ADA assay.
+Topics include statistical analysis for determination of LPC concentration.</p>" />
+  
+
+<meta name="author" content="Kyungmin In, GCCL" />
+
+
+<meta name="date" content="2025-10-01" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"/>
+<link rel="next" href="final-summary.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">LPC Setting Strategy for ~1% Failure Rate</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Introduction</a></li>
+<li class="chapter" data-level="" data-path="author.html"><a href="author.html"><i class="fa fa-check"></i>Author</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><i class="fa fa-check"></i>Chapter 1: Statistical Interpretation of the 1% Failure Rule</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#probabilistic-definition"><i class="fa fa-check"></i>1. Probabilistic Definition</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#standardized-representation"><i class="fa fa-check"></i>2. Standardized Representation</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#variance-combination-principle"><i class="fa fa-check"></i>3. Variance Combination Principle</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#combined-expression-for-lpc-mean"><i class="fa fa-check"></i>4. Combined Expression for LPC Mean</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#simplified-practical-form"><i class="fa fa-check"></i>5. Simplified Practical Form</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#interpretation-and-limitations"><i class="fa fa-check"></i>6. Interpretation and Limitations</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html#bridge-to-practical-evaluation"><i class="fa fa-check"></i>7. Bridge to Practical Evaluation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><i class="fa fa-check"></i>Chapter 2: Signal-to-Concentration Translation and Its Statistical Limitations</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#proof-two-point-regression-linear-interpolation"><i class="fa fa-check"></i>Proof: Two-Point Regression ≡ Linear Interpolation</a></li>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#inverse-mapping"><i class="fa fa-check"></i>Inverse Mapping</a></li>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#practical-implication"><i class="fa fa-check"></i>Practical Implication</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#note-on-directionality-and-inhibition-scale"><i class="fa fa-check"></i>Note on Directionality and % Inhibition Scale</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="chapter-2-signal-to-concentration-translation-and-its-statistical-limitations.html#summary"><i class="fa fa-check"></i>Summary</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><i class="fa fa-check"></i>Chapter 3: Impact of Ignoring LPC Variance on the True Failure Rate</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#concept-and-setup"><i class="fa fa-check"></i>1. Concept and Setup</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#interpretation"><i class="fa fa-check"></i>2. Interpretation</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#theoretical-proof"><i class="fa fa-check"></i>3. Theoretical Proof</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#practical-implication-1"><i class="fa fa-check"></i>4. Practical Implication</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#optional-visualization-of-triangle-lpc--cp-distribution"><i class="fa fa-check"></i>5. Optional Visualization of <span class="math inline">\(\triangle\)</span> = LPC- CP Distribution</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#summary-points"><i class="fa fa-check"></i>Summary Points</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><i class="fa fa-check"></i>Chapter 4: Statistical Stability and Ethical Adjustment of LPC Design</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#the-meaning-of-1-in-practice"><i class="fa fa-check"></i>1. The Meaning of 1 % in Practice</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#why-arbitrary-lpc-adjustment-is-misleading"><i class="fa fa-check"></i>2. Why Arbitrary LPC Adjustment Is Misleading</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#the-correct-statistical-view"><i class="fa fa-check"></i>3. The Correct Statistical View</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#probabilistic-convergence"><i class="fa fa-check"></i>4. Probabilistic Convergence</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#gccls-principle"><i class="fa fa-check"></i>5. GCCL’s Principle</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html"><a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#summary-1"><i class="fa fa-check"></i>6. Summary</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="final-summary.html"><a href="final-summary.html"><i class="fa fa-check"></i>Final Summary</a></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">LPC Setting Strategy for ~1% Failure Rate</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design" class="section level1 unnumbered hasAnchor">
+<h1>Chapter 4: Statistical Stability and Ethical Adjustment of LPC Design<a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>The <strong>1 % LPC failure rate</strong> is a <em>design probability</em>, not a target to be “achieved” by force. No analyst can “make” an assay fail exactly 1 % of the time — it is a probabilistic outcome that becomes evident only after sufficient data accumulation.</p>
+<hr />
+<div id="the-meaning-of-1-in-practice" class="section level2 unnumbered hasAnchor">
+<h2>1. The Meaning of 1 % in Practice<a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#the-meaning-of-1-in-practice" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The 1 % rule defines the <em>expected</em> fraction of low-positive results that will fall below the cut point under stable analytical variability.<br />
+It is not a quality-control quota to be <em>met</em> every week.</p>
+<p><span class="math display">\[
+P(Y_{LPC} \le CP) = 0.01
+\]</span></p>
+<p>This probability is guaranteed only <strong>on average</strong>, assuming the underlying variance structure remains constant.</p>
+<p>Therefore:</p>
+<ul>
+<li><p>A single run showing 2 % or even 3 % LPC failure does <strong>not</strong> imply that the assay has degraded.</p></li>
+<li><p>Conversely, a run with 0 % failures does <strong>not</strong> mean the assay improved. Both are simply random realizations around a long-term expectation of 1 %.</p></li>
+</ul>
+<hr />
+</div>
+<div id="why-arbitrary-lpc-adjustment-is-misleading" class="section level2 unnumbered hasAnchor">
+<h2>2. Why Arbitrary LPC Adjustment Is Misleading<a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#why-arbitrary-lpc-adjustment-is-misleading" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Raising the LPC concentration every time the observed failure rate exceeds 1 % breaks the statistical design. Such adjustment replaces a <strong>probabilistic specification</strong> with a <strong>moving empirical target</strong>, masking the true assay performance.</p>
+<p><span class="math display">\[
+\text{Observed Fail Rate} \neq \text{Designed Probabilistic Threshold}
+\]</span></p>
+<p>When the underlying analytical variance or cut-point drift is not addressed, artificially increasing the LPC signal only hides the problem while inflating the assay’s apparent tolerance.</p>
+<hr />
+</div>
+<div id="the-correct-statistical-view" class="section level2 unnumbered hasAnchor">
+<h2>3. The Correct Statistical View<a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#the-correct-statistical-view" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>If the empirical failure rate persistently deviates from 1 %, the cause lies in the <em>variance model</em>, not in the LPC concentration.</p>
+<p>Possible sources include:</p>
+<ul>
+<li>Long-term drift in SCP distribution (shift of μ or σ)</li>
+</ul>
+<!-- -->
+<ul>
+<li><p>Change in analytical precision between validation and operation</p></li>
+<li><p>Plate-to-plate heterogeneity or operator effect</p></li>
+</ul>
+<p>These require statistical investigation — <em>not ad-hoc signal inflation</em>.</p>
+<hr />
+</div>
+<div id="probabilistic-convergence" class="section level2 unnumbered hasAnchor">
+<h2>4. Probabilistic Convergence<a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#probabilistic-convergence" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Let <span class="math inline">\(f_t\)</span> be the observed LPC failure rate after <em>t</em> independent runs.</p>
+<p><span class="math display">\[
+f_t = \frac{1}{t}\sum_{i=1}^t I(Y_{LPC,i} \le CP)
+\]</span></p>
+<p>By the <strong>Law of Large Numbers</strong>,<br />
+<span class="math display">\[
+\lim_{t \to \infty} f_t = 0.01
+\]</span>provided that the assay system remains stationary (same mean and variance structure).<br />
+Thus, short-term deviations are expected and self-correcting if the system is well controlled.</p>
+<hr />
+</div>
+<div id="gccls-principle" class="section level2 unnumbered hasAnchor">
+<h2>5. GCCL’s Principle<a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#gccls-principle" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>At GCCL, we interpret the 1 % criterion as a <strong>statistical stability metric</strong>, not a performance quota.<br />
+Our internal immunogenicity monitoring framework applies quantitative checks <strong>only when necessary</strong>—for example, when the empirical LPC failure rate begins to rise or persistently deviates from expectation.<br />
+Typical statistical diagnostics include:</p>
+<ul>
+<li><strong>Distributional drift of SCP signals (mean and variance)</strong> when the LPC failure rate shows a sustained increase or unstable pattern.<br />
+</li>
+<li><strong>Estimation of recent LPC variance</strong> to determine whether analytical precision at the low-signal region has changed compared with validation data.<br />
+</li>
+<li><strong>Evaluation of concordance between theoretical and empirical failure rates</strong>, assessing whether the designed 1 % criterion still holds under current assay variability.</li>
+</ul>
+<p>If divergence is detected, we analyze the underlying statistical source— variance inflation, calibration shift, or matrix effect—before considering any physical change to the LPC material.</p>
+<p>This ensures that assay integrity is maintained by <em>statistical traceability</em>, not by arbitrary concentration tuning.</p>
+<hr />
+</div>
+<div id="summary-1" class="section level2 unnumbered hasAnchor">
+<h2>6. Summary<a href="chapter-4-statistical-stability-and-ethical-adjustment-of-lpc-design.html#summary-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li>The 1 % failure rate is a probabilistic expectation, not a controllable output.<br />
+</li>
+<li>LPC adjustment should never be a first-line response to random variation.<br />
+</li>
+<li>Persistent deviation signals a change in variance structure, not in biology.<br />
+</li>
+<li>GCCL’s philosophy is to maintain analytical stability through <strong>continuous statistical surveillance</strong>,<br />
+allowing the 1 % condition to emerge naturally from the system’s true performance.</li>
+</ul>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="final-summary.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/USERNAME/REPO/edit/BRANCH/04-ethnical_adjustment_of_lpc_design.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["_main.HTML"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>

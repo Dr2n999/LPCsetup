@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Statistical Interpretation of the 1% Failure Rule | LPC Setting Strategy for ~1% Failure Rate</title>
+  <meta name="description" content="<p>This book introduces statistical methods for determination of LPC concentration for ADA assay.
+Topics include statistical analysis for determination of LPC concentration.</p>" />
+  <meta name="generator" content="bookdown 0.42 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Statistical Interpretation of the 1% Failure Rule | LPC Setting Strategy for ~1% Failure Rate" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="<p>This book introduces statistical methods for determination of LPC concentration for ADA assay.
+Topics include statistical analysis for determination of LPC concentration.</p>" />
+  <meta name="github-repo" content="rstudio/bookdown-demo" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Statistical Interpretation of the 1% Failure Rule | LPC Setting Strategy for ~1% Failure Rate" />
+  
+  <meta name="twitter:description" content="<p>This book introduces statistical methods for determination of LPC concentration for ADA assay.
+Topics include statistical analysis for determination of LPC concentration.</p>" />
+  
+
+<meta name="author" content="Kyungmin In, GCCL" />
+
+
+<meta name="date" content="2025-10-01" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"/>
+<link rel="next" href="chapter-2-statistical-interpretation-of-the-1-failure-rule.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">Bioequivalence for Biosimilar</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Introduction</a></li>
+<li class="chapter" data-level="" data-path="author.html"><a href="author.html"><i class="fa fa-check"></i>Author</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html"><i class="fa fa-check"></i>Chapter 1: Statistical Interpretation of the 1% Failure Rule</a></li>
+<li class="chapter" data-level="" data-path="statistical-interpretation-of-the-1-failure-rule.html"><a href="statistical-interpretation-of-the-1-failure-rule.html"><i class="fa fa-check"></i>Statistical Interpretation of the 1% Failure Rule</a>
+<ul>
+<li class="chapter" data-level="" data-path="statistical-interpretation-of-the-1-failure-rule.html"><a href="statistical-interpretation-of-the-1-failure-rule.html#probabilistic-definition"><i class="fa fa-check"></i>1. Probabilistic Definition</a></li>
+<li class="chapter" data-level="" data-path="statistical-interpretation-of-the-1-failure-rule.html"><a href="statistical-interpretation-of-the-1-failure-rule.html#standardized-representation"><i class="fa fa-check"></i>2. Standardized Representation</a></li>
+<li class="chapter" data-level="" data-path="statistical-interpretation-of-the-1-failure-rule.html"><a href="statistical-interpretation-of-the-1-failure-rule.html#variance-combination-principle"><i class="fa fa-check"></i>3. Variance Combination Principle</a></li>
+<li class="chapter" data-level="" data-path="statistical-interpretation-of-the-1-failure-rule.html"><a href="statistical-interpretation-of-the-1-failure-rule.html#combined-expression-for-lpc-mean"><i class="fa fa-check"></i>4. Combined Expression for LPC Mean</a></li>
+<li class="chapter" data-level="" data-path="statistical-interpretation-of-the-1-failure-rule.html"><a href="statistical-interpretation-of-the-1-failure-rule.html#simplified-practical-form"><i class="fa fa-check"></i>5. Simplified Practical Form</a></li>
+<li class="chapter" data-level="" data-path="statistical-interpretation-of-the-1-failure-rule.html"><a href="statistical-interpretation-of-the-1-failure-rule.html#interpretation-and-limitations"><i class="fa fa-check"></i>6. Interpretation and Limitations</a></li>
+<li class="chapter" data-level="" data-path="statistical-interpretation-of-the-1-failure-rule.html"><a href="statistical-interpretation-of-the-1-failure-rule.html#bridge-to-practical-evaluation"><i class="fa fa-check"></i>7. Bridge to Practical Evaluation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-2-statistical-interpretation-of-the-1-failure-rule.html"><a href="chapter-2-statistical-interpretation-of-the-1-failure-rule.html"><i class="fa fa-check"></i>Chapter 2: Statistical Interpretation of the 1% Failure Rule</a></li>
+<li class="chapter" data-level="" data-path="signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="signal-to-concentration-translation-and-its-statistical-limitations.html"><i class="fa fa-check"></i>Signal-to-Concentration Translation and Its Statistical Limitations</a>
+<ul>
+<li class="chapter" data-level="" data-path="signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="signal-to-concentration-translation-and-its-statistical-limitations.html#linear-assumption-in-calibration"><i class="fa fa-check"></i>1. Linear Assumption in Calibration</a></li>
+<li class="chapter" data-level="" data-path="signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="signal-to-concentration-translation-and-its-statistical-limitations.html#distortion-of-variance-under-transformation"><i class="fa fa-check"></i>2. Distortion of Variance under Transformation</a></li>
+<li class="chapter" data-level="" data-path="signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="signal-to-concentration-translation-and-its-statistical-limitations.html#effect-of-nonlinear-calibration-on-lpc-failure-rate"><i class="fa fa-check"></i>3. Effect of Nonlinear Calibration on LPC Failure Rate</a></li>
+<li class="chapter" data-level="" data-path="signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="signal-to-concentration-translation-and-its-statistical-limitations.html#recommended-interpretation-and-practice"><i class="fa fa-check"></i>4. Recommended Interpretation and Practice</a></li>
+<li class="chapter" data-level="" data-path="signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="signal-to-concentration-translation-and-its-statistical-limitations.html#toward-a-more-robust-lpc-design"><i class="fa fa-check"></i>5. Toward a More Robust LPC Design</a></li>
+<li class="chapter" data-level="" data-path="signal-to-concentration-translation-and-its-statistical-limitations.html"><a href="signal-to-concentration-translation-and-its-statistical-limitations.html#key-takeaways"><i class="fa fa-check"></i>6. Key Takeaways</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><i class="fa fa-check"></i>Chapter 3: Impact of Ignoring LPC Variance on the True Failure Rate</a>
+<ul>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#concept-and-setup"><i class="fa fa-check"></i>1. Concept and Setup</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#interpretation"><i class="fa fa-check"></i>2. Interpretation</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#theoretical-proof"><i class="fa fa-check"></i>3. Theoretical Proof</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#practical-implication"><i class="fa fa-check"></i>4. Practical Implication</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#optional-visualization-of-triangle-lpc--cp-distribution"><i class="fa fa-check"></i>5. Optional Visualization of <span class="math inline">\(\triangle\)</span> = LPC- CP Distribution</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html"><a href="chapter-3-impact-of-ignoring-lpc-variance-on-the-true-failure-rate.html#summary-points"><i class="fa fa-check"></i>Summary Points</a></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">LPC Setting Strategy for ~1% Failure Rate</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="statistical-interpretation-of-the-1-failure-rule" class="section level1 unnumbered hasAnchor">
+<h1>Statistical Interpretation of the 1% Failure Rule<a href="statistical-interpretation-of-the-1-failure-rule.html#statistical-interpretation-of-the-1-failure-rule" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>The 1% failure rate recommended by the FDA defines a <strong>probabilistic design condition</strong> between the <em>Screening Cut Point (SCP)</em> and the <em>Low Positive Control (LPC)</em>.<br />
+This relationship can be formalized and interpreted in terms of two independent random variables.</p>
+<hr />
+<div id="probabilistic-definition" class="section level2 unnumbered hasAnchor">
+<h2>1. Probabilistic Definition<a href="statistical-interpretation-of-the-1-failure-rule.html#probabilistic-definition" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Let the assay signal for negative samples be <span class="math inline">\(Y_{SCP}\)</span> and for the low-positive control be <span class="math inline">\(Y_{LPC}\)</span>.<br />
+The cut point <span class="math inline">\(CP\)</span> represents the common decision boundary between them.</p>
+<p><span class="math display">\[
+P(Y_{SCP} \le CP) = 0.99, \quad P(Y_{LPC} \le CP) = 0.01
+\]</span></p>
+<p>These two statements describe the same threshold from opposite perspectives:</p>
+<ul>
+<li><p>From the <strong>SCP side</strong>, 99% of negative samples are below the cut point.</p></li>
+<li><p>From the <strong>LPC side</strong>, only 1% of positive samples fall below it — defining the <em>1% LPC failure probability</em>.</p></li>
+</ul>
+<hr />
+</div>
+<div id="standardized-representation" class="section level2 unnumbered hasAnchor">
+<h2>2. Standardized Representation<a href="statistical-interpretation-of-the-1-failure-rule.html#standardized-representation" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>When both distributions are assumed approximately normal,</p>
+<p><span class="math display">\[
+Z_{SCP} = \frac{CP - \mu_{SCP}}{\sigma_{SCP}} = z_{0.99} = 2.326
+\]</span> <span class="math display">\[
+Z_{LPC} = \frac{CP - \mu_{LPC}}{\sigma_{LPC}} = z_{0.01} = -2.326
+\]</span></p>
+<p>Thus, the expected LPC mean is roughly <span class="math inline">\(z_{0.99}\)</span> standard deviations above the cut point when both distributions share similar variability.</p>
+<hr />
+</div>
+<div id="variance-combination-principle" class="section level2 unnumbered hasAnchor">
+<h2>3. Variance Combination Principle<a href="statistical-interpretation-of-the-1-failure-rule.html#variance-combination-principle" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In practice, SCP and LPC are <strong>independent</strong> sources of variability.<br />
+When evaluating the probability that an LPC measurement falls below CP, we consider the difference:</p>
+<p><span class="math display">\[
+X = Y_{LPC} - CP
+\]</span></p>
+<p>Then:</p>
+<p><span class="math display">\[
+Var(X) = Var(Y_{LPC}) + Var(CP) - 2\,Cov(Y_{LPC}, CP)
+\]</span></p>
+<p>Since <span class="math inline">\(Cov(Y_{LPC}, CP) = 0\)</span>, it follows that:</p>
+<p><span class="math display">\[
+Var(X) = \sigma_{LPC}^2 + \sigma_{SCP}^2
+\]</span></p>
+<p>Therefore, the 1% failure rate is defined under <strong>joint uncertainty</strong> from both distributions, not from SCP or LPC alone.</p>
+<hr />
+</div>
+<div id="combined-expression-for-lpc-mean" class="section level2 unnumbered hasAnchor">
+<h2>4. Combined Expression for LPC Mean<a href="statistical-interpretation-of-the-1-failure-rule.html#combined-expression-for-lpc-mean" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>To ensure a 1% failure rate:</p>
+<p><span class="math display">\[
+P(X \le 0) = 0.01 \Rightarrow
+\frac{0 - (\mu_{LPC} - CP)}{\sqrt{\sigma_{LPC}^2 + \sigma_{SCP}^2}} = z_{0.01}
+\]</span></p>
+<p>Rearranging yields:</p>
+<p><span class="math display">\[
+\boxed{
+\mu_{LPC} = CP + z_{0.99}\,\sqrt{\sigma_{SCP}^2 + \sigma_{LPC}^2}
+}
+\]</span></p>
+<p>This is the <strong>fundamental LPC setting equation</strong>, showing that the LPC mean must exceed the cut point by a margin proportional to the <em>combined analytical variance</em>.</p>
+<hr />
+</div>
+<div id="simplified-practical-form" class="section level2 unnumbered hasAnchor">
+<h2>5. Simplified Practical Form<a href="statistical-interpretation-of-the-1-failure-rule.html#simplified-practical-form" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In most validation settings, <span class="math inline">\(\sigma_{LPC}\)</span> is unknown because the LPC material does not yet exist when the cut point is determined.<br />
+Hence, it is set to zero for practical estimation:</p>
+<p><span class="math display">\[
+\mu_{LPC} \approx \mu_{SCP} + k\,\sigma_{SCP}
+\]</span></p>
+<p>where <em>k</em> depends on available data and conservativeness:</p>
+<table>
+<colgroup>
+<col width="24%" />
+<col width="26%" />
+<col width="24%" />
+<col width="24%" />
+</colgroup>
+<thead>
+<tr>
+<th>k value</th>
+<th>Statistical basis</th>
+<th>Typical context</th>
+<th>Approx. effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">\(z_{0.99}=2.326\)</span></td>
+<td>Normal, n ≥ 6</td>
+<td>Standard practice</td>
+<td>~1% fail</td>
+</tr>
+<tr>
+<td><span class="math inline">\(t_{0.99,df=n-1}\)</span></td>
+<td>Limited data</td>
+<td>Conservative</td>
+<td>Slightly higher LPC</td>
+</tr>
+<tr>
+<td><span class="math inline">\(t_{0.95,df=n-1}\)</span></td>
+<td>Small n or critical assays</td>
+<td>Very conservative</td>
+<td>&lt;1% fail</td>
+</tr>
+</tbody>
+</table>
+<hr />
+</div>
+<div id="interpretation-and-limitations" class="section level2 unnumbered hasAnchor">
+<h2>6. Interpretation and Limitations<a href="statistical-interpretation-of-the-1-failure-rule.html#interpretation-and-limitations" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The theoretical 1% failure rate assumes that: \</p>
+<p>1. SCP and LPC are normally distributed and independent,<br />
+2. The SCP estimate (<span class="math inline">\(\mu_{SCP}, \sigma_{SCP}\)</span>) remains stable over time, and<br />
+3. Analytical precision at the LPC level is comparable to that at the SCP level.</p>
+<p>In real assay runs, deviations from these assumptions are common: \</p>
+<ul>
+<li><p>If <strong>LPC variance</strong> is higher than that of SCP, actual failure rates may exceed 1%.</p></li>
+<li><p>If <strong>SCP drifts upward</strong> over time, the empirical failure rate may drop below 1%.</p></li>
+</ul>
+<p>Therefore, the 1% rule should be viewed as a <strong>statistical design target</strong>, not as an empirical constant.</p>
+<hr />
+</div>
+<div id="bridge-to-practical-evaluation" class="section level2 unnumbered hasAnchor">
+<h2>7. Bridge to Practical Evaluation<a href="statistical-interpretation-of-the-1-failure-rule.html#bridge-to-practical-evaluation" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In many titer-based ADA assays, the SCP is converted from signal to <em>concentration units</em> using a linear calibration model.<br />
+Then, a one-sided <span class="math inline">\(t_{0.99}\)</span> is applied on the concentration scale to set the LPC concentration.</p>
+<p>While convenient, this practice implicitly assumes <strong>equal variance across the calibration domain</strong> —<br />
+an assumption that does not always hold, particularly when dilutional nonlinearity or background noise affects low-concentration regions.</p>
+<p>In the next chapter, we will analyze how this conversion impacts the effective failure probability,<br />
+and how to interpret or adjust LPC design when the signal–concentration relationship is not strictly linear.</p>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="chapter-1-statistical-interpretation-of-the-1-failure-rule.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="chapter-2-statistical-interpretation-of-the-1-failure-rule.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/USERNAME/REPO/edit/BRANCH/01-interpretation.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["_main.HTML"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>
