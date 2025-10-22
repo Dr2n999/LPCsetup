@@ -28,10 +28,9 @@ Statistically, it corresponds to designing the LPC such that approximately **1% 
 
 
 
-<div class="figure" style="text-align: center">
-<img src="_main_files/figure-html/unnamed-chunk-2-1.png" alt="Conceptual illustration of SCP–LPC relationship and 1% failure region" width="672" />
-<p class="caption">(\#fig:unnamed-chunk-2)Conceptual illustration of SCP–LPC relationship and 1% failure region</p>
-</div>
+
+
+<img src="assets/figs/FailZone.png" style="display: block; margin: auto;" />
 
 In practice, many laboratories now express the Screening Cut Point (SCP) in concentration units (rather than signal units) using calibration-based regression,and derive the LPC concentration by applying a one-sided t0.99 multiplier to the SCP estimate.\
 In the next section, we will examine:
@@ -144,7 +143,7 @@ $$
 where *k* depends on available data and conservativeness:
 
 | k value | Statistical basis | Typical context | Approx. effect |
-|------------------|-------------------|------------------|------------------|
+|----|----|----|----|
 | $z_{0.99}=2.326$ | Normal, n ≥ 6 | Standard practice | \~1% fail |
 | $t_{0.99,df=n-1}$ | Limited data | Conservative | Slightly higher LPC |
 | $t_{0.95,df=n-1}$ | Small n or critical assays | Very conservative | \<1% fail |
@@ -159,7 +158,7 @@ The theoretical 1% failure rate assumes that:
 2.  The SCP estimate ($\mu_{SCP}, \sigma_{SCP}$) remains stable over time, and\
 3.  Analytical precision at the LPC level is comparable to that at the SCP level.
 
-In real assay runs, deviations from these assumptions are common, i.e., $\sigma_{SCP} \ne \sigma_{LPC}$.  
+In real assay runs, deviations from these assumptions are common, i.e., $\sigma_{SCP} \ne \sigma_{LPC}$.\
 Therefore,
 
 $$
@@ -180,7 +179,7 @@ P(\mathrm{LPC} \le CP)
 \end{aligned}
 $$
 
-It indicates that 
+It indicates that
 
 -   If **LPC variance** is higher than that of SCP, actual failure rates may exceed 1%.
 
